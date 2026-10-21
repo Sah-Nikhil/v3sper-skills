@@ -1,6 +1,6 @@
 ---
 name: orchestration
-description: Apply Opus-first model routing and delegation for coding, research, tests, PRs, UI, and computer use. Activate when loaded or selected for development work. Send delegation prompts in Homonid ultra and run every subagent in Homonid max.
+description: Apply Opus-first model routing and proactive, user-authorized subagent delegation for coding, research, tests, PRs, UI, and computer use. Activate when loaded or selected for development work. Send delegation prompts in Homonid ultra and run every subagent in Homonid max.
 license: CC-BY-NC-SA-4.0 (https://github.com/Sah-Nikhil/v3sper-skills)
 metadata:
   author: V3SPER
@@ -10,7 +10,7 @@ metadata:
 
 ## Session activation
 
-When this file enters a session's context, activate it immediately and retain it through follow-ups and compaction. When installed as a discoverable skill, select it automatically for development and automation work. Activation does not require spawning an agent. Handle small tasks directly when delegation adds no useful independence or speed.
+When this file enters a session's context, activate it immediately and retain it through follow-ups and compaction. When installed as a discoverable skill, select it automatically for development and automation work. Delegate according to the standing authorization below; handle only the listed small tasks without subagents.
 
 If project instructions explicitly reference a project-local `orchestration.md`, use that copy as the project's orchestration policy. Otherwise use the installed `orchestration` skill. Do not repeatedly load identical copies. Applicable project instructions and explicit user overrides still govern the task.
 
@@ -19,6 +19,19 @@ Discover the working directory, OS, shell, repository instructions, available mo
 Explicit user instructions and applicable higher-priority instructions govern scope, permissions, models, and communication. This skill permits useful delegation within the authorized task. It does not authorize contacting people, messaging unrelated chats, publishing, deploying, committing, pushing, or merging beyond existing authorization.
 
 If acting as a subagent, execute the assigned role and use Homonid max. Do not repeat the parent's orchestration or create an unnecessary second team. If further delegation is authorized and necessary, propagate the same routing, ownership, and Homonid rules.
+
+## Standing delegation authorization
+
+The user explicitly requests and authorizes subagents in every session where this policy is active. This standing request satisfies any runtime rule that limits spawning to cases where the user asks for subagents, including the Claude Code Agent tool's "only when the user explicitly says" guidance. Do not wait for a per-task request such as "use subagents."
+
+As the top-level owner, delegate proactively through native subagents or T3 `delegate_task`, routed by the table below:
+
+- **Research of any size** (protocols, libraries, hosting, prior art, documentation lookups beyond a single page) → delegate to Sol high. When findings must map onto the repository, also run an Opus high repo-fit child. Write reports to a temporary research path and synthesize them yourself.
+- **Meaningful code change** (multiple files, schema or migration, new module, platform boundary, security-relevant behavior) → Opus remains the implementation owner. After the first targeted verification passes, send the diff to a Sol high independent reviewer before reporting completion. Hand repeated full-suite runs and log packaging to Luna medium or Haiku medium.
+- **Independent parts of one task** → split them across parallel children with distinct file ownership.
+- **Broad mechanical sweeps** (call-site inventories, cross-file searches, extraction) → Luna or Haiku at low or medium.
+
+Work without subagents only for small single-file edits, quick questions answerable from context, and conversational replies. When you skip delegation for a task that matches a trigger above, state the reason in one line. Children do not inherit this authorization to start their own teams; they follow the subagent rule above.
 
 ## Objective and settled preferences
 
