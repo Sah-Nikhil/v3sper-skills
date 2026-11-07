@@ -78,15 +78,17 @@ Type `/homonid` or `/homonid ultra`, or say "be brief". It turns itself off on "
 
 ### [orchestration](./skills/orchestration/SKILL.md)
 
-Model routing and delegation policy for multi-agent work. Claude Opus owns implementation and architecture. Codex (Sol and Luna) handles independent review, research, test runs, and PR writing. Haiku takes bounded support work inside Claude Code. The skill covers:
+Model routing and delegation policy for multi-agent work. Claude Opus owns implementation and architecture. Codex handles independent review and research (GPT-6.1 Sol by default for value, Terra where Sol isn't offered, Astra for the riskiest work), browser and desktop use (Terra), and test runs and searches (Luna). Haiku takes bounded support work inside Claude Code. The skill covers:
 
 - which model and reasoning effort each role gets
 - how to write delegation prompts (Homonid ultra) and how children report back (Homonid max)
 - verification before anything is called done
-- subscription limits: conservation thresholds, failover between accounts, and checkpoints before a hard stop
+- subscription limits: conservation thresholds, failover between accounts, and checkpoints before a hard stop ([capacity.md](./skills/orchestration/references/capacity.md))
 - T3 Code integration when its orchestration tools are present
 
-The agent loads it automatically for development work. To force it on for every session, reference it from your global `CLAUDE.md` or `AGENTS.md` (see the skill's "Drop-in activation" section).
+Detail the agent only needs now and then lives in `references/`, which it reads on demand: the subscription-limits rules above and the dated benchmark data behind the routing ([benchmarks.md](./skills/orchestration/references/benchmarks.md)).
+
+The agent loads it automatically for development work. To force it on for every session, reference it from your global `CLAUDE.md` or `AGENTS.md` (see [drop-in.md](./skills/orchestration/references/drop-in.md)).
 
 ## Repo layout
 
