@@ -78,7 +78,7 @@ Type `/homonid` or `/homonid ultra`, or say "be brief". It turns itself off on "
 
 ### [orchestration](./skills/orchestration/SKILL.md)
 
-Model routing and delegation policy for multi-agent work. Claude Opus owns implementation and architecture. Codex handles independent review and research (GPT-6.1 Sol by default for value, Terra where Sol isn't offered, Astra for the riskiest work), browser and desktop use (Terra), and test runs and searches (Luna). Haiku takes bounded support work inside Claude Code. The skill covers:
+Model routing and delegation policy for multi-agent work. Gemini 4 Neon (on a Google AI Pro subscription route) or Claude Opus owns each change, chosen by which plan has headroom in its 5-hour and weekly windows, and the other model critiques consequential plans. Without Neon, Opus does everything. Codex handles independent review and research (GPT-6.2 Sol by default for value, GPT-6.2 Astra for the riskiest work), browser and desktop use (Terra), and test runs and searches (Luna). Haiku takes bounded support work inside Claude Code. The skill covers:
 
 - which model and reasoning effort each role gets
 - how to write delegation prompts (Homonid ultra) and how children report back (Homonid max)

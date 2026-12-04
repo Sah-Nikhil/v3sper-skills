@@ -1,5 +1,7 @@
 # 0003: Codex routing by value (GPT-6.1 Sol, Terra, Astra); page fetches stay native
 
+Model choices superseded by [ADR 0004](./0004-pareto-routing-neon.md) on 2026-12-05. The page-fetch, reference-file, and delegation-trigger decisions still stand.
+
 Date: 2026-11-07
 
 ## Context
